@@ -37,6 +37,9 @@ FlightPane is intended for a general audience and is not directed at children. W
 Changes to this policy
 If the app or this policy changes in a way that affects your data, we will update this page and its date. The current version is always at this address.
 
+Use of the site and app
+The text, artwork, code and design of FlightPane are protected by copyright. Please do not copy them, or use them to train AI or machine-learning models, without written permission. Do not reverse engineer, decompile or modify the app, except where the law gives you that right regardless of this notice.
+
 No warranty
 FlightPane is provided "as is", without warranty of any kind, to the extent permitted by law. Your statutory consumer rights are not affected.
 
