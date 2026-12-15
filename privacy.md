@@ -5,7 +5,7 @@ Last updated: December 2026
 FlightPane does not collect, store, transmit or share any personal information about you. It has no accounts, no advertising, no analytics and no telemetry. By default it works completely offline.
 
 Who is responsible
-FlightPane is made by Krüger Róbert (Hungary). For privacy questions, contact flightpane.help@outlook.com.
+FlightPane is made by Krüger Róbert, an independent developer based in Hungary (an individual, not a company). For privacy questions, contact flightpane.help@outlook.com.
 
 What the app does on your computer
 The app draws a transparent, click-through window over your desktop. It reads the positions and sizes of your open windows only so that snow can settle on them and the airport can sit on your taskbar. It does not read, record or store the content of any window, and it takes no screenshots. It does not read your files, documents, browsing history, clipboard or keystrokes.
@@ -20,10 +20,10 @@ Purchases and licences
 Optional plans (Basic, Real) and the Founder pack are sold and handled entirely by the Microsoft Store. FlightPane never sees your payment details, name or e-mail address. The app only asks Windows whether a plan is active on the Microsoft account used in the Store, to unlock its features. This check happens on your computer through Windows. Microsoft's own privacy statement applies to your Store account and purchases.
 
 What we never do
-We do not sell, rent or share your data, because we do not have it. There are no advertising IDs, no tracking, no profiling, no cookies in the app, no crash reports sent automatically, and no third-party code that sends data.
+We do not sell, rent or share your data, because we do not have it. There are no advertising IDs, no tracking, no profiling, no cookies in the app, no crash reports sent by FlightPane, and no third-party code that sends data. Windows itself may send its own diagnostic data to Microsoft, depending on your Windows privacy settings; that is covered by Microsoft's privacy statement.
 
 This website
-The website is hosted on GitHub Pages, and GitHub may keep standard server logs (such as IP addresses) under its own privacy policy. The site itself has no cookies, no ads, no analytics and no tracking scripts. Your chosen language is remembered only in your browser's local storage, which you can clear at any time. If you e-mail us, we use your address and message only to reply to you, and delete them when they are no longer needed.
+The website is hosted on GitHub Pages, and GitHub may keep standard server logs (such as IP addresses) under its own privacy policy. The site itself has no cookies, no ads, no analytics and no tracking scripts. Your chosen language is remembered only in your browser's local storage, which you can clear at any time. If you e-mail us, we use your address and message only to reply to you, and delete them within 30 days after the conversation ends.
 
 Your rights
 Because FlightPane holds no personal data about you, there is normally nothing to access, correct or delete. If you contacted us by e-mail, you can ask us to see, correct or delete what we hold, and you can object to or restrict its use. If you are in the EU/EEA, you also have the right to complain to your local data protection authority. In Hungary this is the NAIH (naih.hu).
@@ -32,10 +32,13 @@ Legal basis
 Where any processing happens (replying to your e-mail, or the weather lookup you switch on yourself), it is based on your request or consent, and on our legitimate interest in answering you. You can withdraw consent at any time by turning the setting off.
 
 Children
-FlightPane is a desktop toy and is suitable for all ages. We do not knowingly collect any data from anyone, including children.
+FlightPane is intended for a general audience and is not directed at children. We do not knowingly collect any data from anyone, including children.
 
 Changes to this policy
 If the app or this policy changes in a way that affects your data, we will update this page and its date. The current version is always at this address.
+
+No warranty
+FlightPane is provided "as is", without warranty of any kind, to the extent permitted by law. Your statutory consumer rights are not affected.
 
 Contact
 flightpane.help@outlook.com
