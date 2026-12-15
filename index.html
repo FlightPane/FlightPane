@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FlightPane</title>
+<link rel="icon" type="image/svg+xml" data-logo href="assets/logo-winter.svg">
 <meta name="description" content="FlightPane: a snow overlay and a live airport on your Windows taskbar.">
 <style>
 *{box-sizing:border-box}
@@ -34,7 +35,7 @@ footer{margin-top:44px;font-size:13px;color:#aab0d8;border-top:1px solid rgba(16
 <body>
 <div class="snow" id="snow"></div>
 <div class="wrap">
-  <span class="badge">FOR WINDOWS</span>
+  <img data-logo src="assets/logo-winter-detailed.svg" width="96" height="96" alt="FlightPane logo" style="display:block;margin:0 0 16px"><span class="badge">FOR WINDOWS</span>
   <h1><b>Flight</b>Pane</h1>
   <p class="tag">Snow on your windows. An airport on your taskbar.</p>
 
@@ -70,5 +71,5 @@ footer{margin-top:44px;font-size:13px;color:#aab0d8;border-top:1px solid rgba(16
 <script>
 (function(){var s=document.getElementById('snow');for(var i=0;i<45;i++){var d=document.createElement('i');d.style.left=Math.random()*100+'%';var z=2+Math.random()*4;d.style.width=d.style.height=z+'px';d.style.opacity=.3+Math.random()*.6;d.style.animationDuration=(7+Math.random()*10)+'s';d.style.animationDelay=(-Math.random()*14)+'s';s.appendChild(d)}})();
 </script>
-</body>
+<script>(function(){var m=new Date().getMonth()+1,s=m<3||m>11?"winter":m<6?"spring":m<9?"summer":"autumn";[].forEach.call(document.querySelectorAll("[data-logo]"),function(e){var a=e.tagName=="LINK"?"href":"src";e.setAttribute(a,e.getAttribute(a).replace("winter",s))})})()</script></body>
 </html>
