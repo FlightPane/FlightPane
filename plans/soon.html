@@ -676,4 +676,4 @@ d.style.overflow="hidden";a.onfinish=function(){a=null;d.style.overflow="";if(!c
 function set(v){f.style.width=v+"%";P.forEach(function(p){var o=p.dataset.off?+p.dataset.off:999;p.classList.toggle("done",+p.dataset.t<=v&&v<o)});D.forEach(function(d){var on=+d.dataset.t<=v;d.classList.toggle("on",on);d.textContent=on?"\u2713":"?"})}
 function tick(ts){t0=t0||ts;var k=Math.min(1,(ts-t0)/2600);set(B*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(tick)}
 var cs=document.querySelector(".cs svg");document.querySelector(".cs").addEventListener("pointermove",function(e){var r=this.getBoundingClientRect();cs.style.setProperty("--px",((e.clientX-r.left)/r.width-.5)*2)});
-if(matchMedia("(prefers-reduced-motion:reduce)").matches)set(B);else setTimeout(function(){requestAnimationFrame(tick)},600)})()</script><script src="../assets/i18n.js"></script></body></html>
+if(matchMedia("(prefers-reduced-motion:reduce)").matches)set(B);else setTimeout(function(){requestAnimationFrame(tick)},600)})()</script><script src="../assets/i18n.js?v=3"></script></body></html>
