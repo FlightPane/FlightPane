@@ -3,7 +3,7 @@ function ls(){try{return localStorage.getItem("fp-lang")}catch(e){return null}}
 function ss(v){try{localStorage.setItem("fp-lang",v)}catch(e){}}
 function ok(c){return LG.some(function(x){return x[0]==c})}
 function n(s){return s.replace(/\s+/g," ").trim()}
-function tr(s){var k=n(s),a=D[k];if(!a||cur=="en")return null;var t=a[LG.findIndex(function(x){return x[0]==cur})-1];if(!t)return null;var m=s.match(/^(\s*)[\s\S]*?(\s*)$/);return m[1]+t+m[2]}
+function tr(s){var tm=s.indexOf("\u2122")>-1,k=n(s.replace(/\u2122/g,"")),a=D[k];if(!a||cur=="en")return null;var t=a[LG.findIndex(function(x){return x[0]==cur})-1];if(!t)return null;var m=s.match(/^(\s*)[\s\S]*?(\s*)$/);if(tm&&t.indexOf("FlightPane\u2122")<0)t=t.replace("FlightPane","FlightPane\u2122");return m[1]+t+m[2]}
 var AT=["placeholder","aria-label","alt","title"];
 function node(t){var o=orig.get(t);if(o===undefined){o=t.nodeValue;orig.set(t,o)}else if(t.__fp!==t.nodeValue){o=t.nodeValue;orig.set(t,o)}var r=tr(o);var x=r===null?o:r;if(t.nodeValue!==x)t.nodeValue=x;t.__fp=x}
 function el(e){var m=oa.get(e);if(!m){m={};oa.set(e,m)}AT.forEach(function(a){if(!e.hasAttribute||!e.hasAttribute(a))return;var v=e.getAttribute(a);if(m[a]===undefined||m[a].t!==v){m[a]={o:v,t:v}}var r=tr(m[a].o);var nv=r===null?m[a].o:r;if(nv!==v)e.setAttribute(a,nv);m[a].t=nv})}
